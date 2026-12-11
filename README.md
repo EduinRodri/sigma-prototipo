@@ -1,5 +1,11 @@
 # SIGMA — prototipo funcional (Django)
 
+## Documentos del proyecto
+
+- [Manual técnico](docs/manual-tecnico.md)
+- [Documento de formulación (Actividad 2)](docs/actividad-2-formulacion.pdf)
+- [Sistema publicado](https://sigma-3mnz.onrender.com) · [Video del funcionamiento](https://youtu.be/w-iiu1JxIcA)
+
 ## Instalarlo en un computador
 
 Requisitos: [Python 3.13](https://www.python.org/downloads/) y [uv](https://docs.astral.sh/uv/getting-started/installation/), los dos gratuitos.
